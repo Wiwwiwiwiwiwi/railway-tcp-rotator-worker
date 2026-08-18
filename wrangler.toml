@@ -1,0 +1,15 @@
+name = "railway-tcp-rotator-worker"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# متغیرهای اختیاری (از طریق Dashboard/CLI یا secrets بهتر است)
+[vars]
+# ALLOWED_UID = "123456789"
+
+# KV برای ذخیره state و توکن‌ها
+# یکبار بساز:  wrangler kv namespace create STATE_KV
+# سپس id را اینجا قرار بده:
+[[kv_namespaces]]
+binding = "STATE_KV"
+id = "00000000000000000000000000000000"
